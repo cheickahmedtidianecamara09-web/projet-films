@@ -1,0 +1,73 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER identique à index */
+header {
+    margin-bottom: 20px;
+}
+
+nav {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: larger;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+h1 {
+    font-size: 120px;
+    background: url(banner1.jpg) bottom;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Bloc du film */
+#details-films {
+    max-width: 700px;
+    margin: 20px auto;
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 7px black;
+    text-align: center;
+}
+
+/* Image */
+#details-films img {
+    width: 300px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* Texte */
+#details-films p {
+    font-size: 18px;
+    margin: 10px 0;
+    text-align: left;
+}
+
+/* Bouton retour */
+.bouton-retour {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background: grey;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
