@@ -9,10 +9,12 @@ nav {
   color: white;
   padding: 10px;
   font-size: larger;
+  display: flex;
+  justify-content: center;
 }
 
 h1 {
-    font-size: 120px;
+    font-size: clamp(2rem, 8vw, 6rem);
     background: url(banner1.jpg) bottom;
     background-size: cover;
     background-attachment: fixed;
@@ -63,4 +65,17 @@ body {
 
 .bouton-ensavoirplus{
   background: #555;
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: clamp(1.5rem, 6vw, 4rem); }
+  nav { flex-direction: column; align-items: center; }
+  #films { grid-template-columns: 1fr; }
+  #films img { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 2rem; }
+  nav { padding: 5px; }
+  #films { padding: 5px; }
 }
