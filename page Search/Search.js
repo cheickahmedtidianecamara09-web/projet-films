@@ -2,7 +2,7 @@ const apiKey = "aa399814";
 const input = document.getElementById("search-input");
 const box = document.getElementById("films");
 
-// Fonction simple pour chercher des films
+
 function searchMovies() {
     const search = input.value.trim();
 
@@ -15,7 +15,7 @@ function searchMovies() {
         .then(res => res.json())
         .then(data => {
 
-    box.innerHTML = ""; // on vide
+    box.innerHTML = ""; 
 
     if (data.Response === "True") {
 
@@ -41,10 +41,10 @@ function searchMovies() {
 
 let debounceTimeout;
 
-// On remplace l'ancien eventListener par celui-ci
+
 input.addEventListener("input", () => {
-    clearTimeout(debounceTimeout);        // on annule la recherche précédente si l'utilisateur continue de taper
-    debounceTimeout = setTimeout(searchMovies, 300); // on attend 300ms avant de lancer searchMovies
+    clearTimeout(debounceTimeout);  
+    debounceTimeout = setTimeout(searchMovies, 300); 
 });
 
 

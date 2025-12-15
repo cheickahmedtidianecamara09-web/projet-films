@@ -1,4 +1,4 @@
-/* Reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +10,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* HEADER identique à index */
+
 header {
     margin-bottom: 20px;
 }
@@ -36,7 +36,7 @@ h1 {
     color: white;
 }
 
-/* Bloc du film */
+
 #details-films {
     max-width: 700px;
     margin: 20px auto;
@@ -47,21 +47,21 @@ h1 {
     text-align: center;
 }
 
-/* Image */
+
 #details-films img {
     width: 300px;
     border-radius: 8px;
     margin: 15px 0;
 }
 
-/* Texte */
+
 #details-films p {
     font-size: 18px;
     margin: 10px 0;
     text-align: left;
 }
 
-/* Bouton retour */
+
 .bouton-retour {
     display: inline-block;
     margin-top: 15px;
