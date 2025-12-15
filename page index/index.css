@@ -14,7 +14,7 @@ nav {
 }
 
 h1 {
-    font-size: clamp(2rem, 8vw, 6rem);
+    font-size: clamp(160px);
     background: url(banner1.jpg) bottom;
     background-size: cover;
     background-attachment: fixed;
@@ -67,15 +67,12 @@ body {
   background: #555;
 }
 
-@media (max-width: 768px) {
-  h1 { font-size: clamp(1.5rem, 6vw, 4rem); }
-  nav { flex-direction: column; align-items: center; }
-  #films { grid-template-columns: 1fr; }
-  #films img { max-width: 100%; }
-}
-
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   h1 { font-size: 2rem; }
-  nav { padding: 5px; }
-  #films { padding: 5px; }
+  nav { flex-direction: column; }
+  #films { grid-template-columns: 1fr; }
+  #films img { max-width: 180px; }
+   
 }
+  
+
